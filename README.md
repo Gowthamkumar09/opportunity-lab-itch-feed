@@ -1,3 +1,5 @@
+> ⚠️ **Demo / old version — no longer maintained.** Sample data only. The current version is **[opportunity-lab](https://github.com/Gowthamkumar09/opportunity-lab)**.
+
 # Opportunity Lab: Founder Itch Feed (concept demo)
 
 **A visual prototype of a live feed of problems founders and developers say out loud,
